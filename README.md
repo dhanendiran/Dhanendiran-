@@ -41,7 +41,7 @@ Dynamic video browsing platform with API integration and search functionality.
 - Optimized Rendering & Lazy Loading  
 
 🔗 Live: https://y2tube-clone.netlify.app/  
-💻 Code: (add repo link)  
+
 
 ---
 
@@ -53,7 +53,7 @@ AI-powered chat interface with asynchronous request handling.
 - Efficient State Management  
 
 🔗 Live: https://geminifake.netlify.app/  
-💻 Code: (add repo link)  
+
 
 ---
 
@@ -65,7 +65,7 @@ Real-time weather application with optimized API handling.
 - Responsive UI  
 
 🔗 Live: https://dhaneweatherforecast.netlify.app  
-💻 Code: (add repo link)  
+ 
 
 ---
 
